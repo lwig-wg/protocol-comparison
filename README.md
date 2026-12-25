@@ -2,7 +2,8 @@
 
 This is the working area for the IETF [IOTOPS Working Group](https://datatracker.ietf.org/wg/iotops/documents/) Internet-Draft, "Comparison of Constrained Application Protocol (CoAP) Security Protocols".
 
-* [Editor's Copy](https://lwig-wg.github.io/protocol-comparison/#go.draft-ietf-iotops-security-protocol-comparison.html)
+* [Editor's Copy HTML](https://lwig-wg.github.io/protocol-comparison/draft-ietf-iotops-security-protocol-comparison.html)
+* [Editor's Copy Text](https://lwig-wg.github.io/protocol-comparison/draft-ietf-iotops-security-protocol-comparison.txt)
 * [Datatracker Page](https://datatracker.ietf.org/doc/draft-ietf-iotops-security-protocol-comparison)
 * [Working Group Draft](https://datatracker.ietf.org/doc/html/draft-ietf-iotops-security-protocol-comparison)
 * [Compare Editor's Copy to Working Group Draft](https://lwig-wg.github.io/protocol-comparison/#go.draft-ietf-iotops-security-protocol-comparison.diff)
